@@ -1,0 +1,11 @@
+{"type": "join", "ts": 0, "consumer": "c1", "partitions": ["p0"]}
+{"type": "produce", "ts": 100, "partition": "p0", "offset": 1000}
+{"type": "poll", "ts": 1000, "consumer": "c1"}
+{"type": "batch_start", "ts": 1000, "consumer": "c1", "partition": "p0", "offset": 0, "size": 500}
+{"type": "heartbeat", "ts": 9000, "consumer": "c1"}
+{"type": "heartbeat", "ts": 18000, "consumer": "c1"}
+{"type": "heartbeat", "ts": 27000, "consumer": "c1"}
+{"type": "heartbeat", "ts": 36000, "consumer": "c1"}
+{"type": "tick", "ts": 40000}
+{"type": "rebalance", "ts": 41000, "assignments": {"c2": ["p0"]}}
+{"type": "commit", "ts": 42000, "consumer": "c1", "partition": "p0", "offset": 500, "generation": 1}
